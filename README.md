@@ -19,6 +19,10 @@
 
 ```git clone https://gitverse.ru/YaroslavIgoshin/Relay_Boss.git```
 
+или
+
+```git clone https://github.com/IgoshinYaroslav/Relay_Boss.git```
+
 ### Сборка:
 
 * Arduino UNO R3 (Отладочная плата)
